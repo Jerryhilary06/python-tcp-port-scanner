@@ -20,16 +20,18 @@ A command-line TCP port scanner built with Python.
 
 Scan a single port:
 
-```bash 
-python port_scanner.py --target 127.0.0.1 --ports 8000
+</> Bash
+``` python port_scanner.py --target 127.0.0.1 --ports 8000 ```
 
 Scan a range of ports:
 
-python port_scanner.py --target 127.0.0.1 --ports 8000-8010
+</> Bash
+``` python port_scanner.py --target 127.0.0.1 --ports 8000-8010 ```
 
 ## Running Tests
 
-python -m pytest -v
+</> Bash
+``` python -m pytest -v ```
 
 ## Testing
 
